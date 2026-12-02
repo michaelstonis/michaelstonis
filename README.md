@@ -1,6 +1,6 @@
-# Howdy! I'm Michael Stonis 🍂
+# Howdy! I'm Michael Stonis ❄️
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=D2691E&center=false&vCenter=false&width=435&lines=President+%40+Eight-Bot;10x+Microsoft+MVP;Author+of+Enterprise+App+Patterns+for+.NET+MAUI;Building+delightful+mobile+experiences)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=A8D8EA&center=false&vCenter=false&width=435&lines=President+%40+Eight-Bot;10x+Microsoft+MVP;Author+of+Enterprise+App+Patterns+for+.NET+MAUI;Building+delightful+mobile+experiences)](https://git.io/typing-svg)
 
 I'm a **Mobile Solution Architect** and **Microsoft MVP** based in the Chicago area. I have a passion for creating user-friendly, innovative applications for enterprises and helping organizations embrace consumer technologies like AI, mobile, and whatever the future may bring.
 
@@ -8,7 +8,7 @@ I am the **President at [Eight-Bot](https://eight.bot)**, where we craft custom 
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### 🧊 Tech Stack & Tools
 
 <p align="left">
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
@@ -21,17 +21,18 @@ I am the **President at [Eight-Bot](https://eight.bot)**, where we craft custom 
 
 ---
 
-### 🔭 Current Projects & Highlights
+### 🌨️ Current Projects & Highlights
 
-* **[Broadside](https://github.com/michaelstonis/Broadside)**: A new fully managed .NET PDF library — read, write, edit, and render ISO 32000-2 compliant PDFs, MIT licensed.
+* **[Broadside](https://github.com/michaelstonis/Broadside)**: A new fully managed .NET PDF library — read, write, edit, and render ISO 32000-2 compliant PDFs, MIT licensed. Actively shipping updates.
 * **[KumikoUI](https://ston.is/blog/maui/kumiko-ui/)**: A free, open-source, canvas-drawn DataGrid for .NET MAUI — recently updated with action buttons, per-column edit triggers, and custom fonts.
+* **[tiny-clips](https://github.com/michaelstonis/tiny-clips)**: A lightweight macOS & Windows menu bar app for capturing screenshots, video, and animated GIFs of a selected screen region.
 * **[MauiNativePdfView](https://github.com/TheEightBot/MauiNativePdfView)**: A high-performance, cross-platform PDF viewer for .NET MAUI.
 * **[Enterprise Application Patterns using .NET MAUI](https://aka.ms/maui-ebook)**: I wrote the book on architectural guidance for building adaptable, maintainable, and testable .NET MAUI apps.
 * **Eight-Bot**: Leading the charge on helping companies leverage mobile, cloud, and AI.
 
 ---
 
-### ⌨ Blog
+### 📖 Blog
 
 - **[You Can Just Build It Yourself](https://ston.is/blog/development/build-it-yourself/)**
 - **[Copilot on a Credit Budget](https://ston.is/blog/development/copilot-credit-budget/)**
